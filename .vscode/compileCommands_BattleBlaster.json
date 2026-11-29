@@ -1,0 +1,154 @@
+[
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BasePawn.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BasePawn.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlaster.Build.cs",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlaster.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlaster.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlasterGameInstance.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlasterGameInstance.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlasterGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\BattleBlasterGameMode.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\HealthComponent.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\HealthComponent.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Projectile.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Projectile.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\ScreenMessage.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\ScreenMessage.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Tank.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Tank.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Tower.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\Source\\BattleBlaster\\Tower.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\NoMercy\\Documents\\Unreal Projects\\BattleBlaster\\.vscode\\compileCommands_BattleBlaster\\BattleBlaster.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.7\\Engine\\Source"
+	}
+]
